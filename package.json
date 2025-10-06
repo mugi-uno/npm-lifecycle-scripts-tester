@@ -1,0 +1,14 @@
+{
+  "name": "npm-lifecycle-scripts-tester",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "preinstall": "echo 'preinstall'",
+    "postinstall": "echo 'postinstall'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.17.1"
+}
